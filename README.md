@@ -45,4 +45,4 @@ Automated test suite developed for the **Software Testing and Automation** final
 ## Team & Roles
 
 - **Berra Demiralay (`@berryhibiscuz`):** Unit tests (`src/shop_utils.py`, `tests/unit/`), API tests (`tests/api/`), Test Plan (Scope, Levels/Types, Test Data, Entry/Exit Criteria, Roles), `README.md`, and 2 Bug Reports.
-- **Partner (`@sumberis`):** UI automation with Page Object Model (`pages/`, `tests/ui/`), GitHub Actions CI pipeline, Test Plan (Tools, UI/CI Approach, Risks), and 1 Bug Report.
+- **Sümeyye Beriş (`@sumberis`):** UI automation with Page Object Model (`pages/`, `tests/ui/`), GitHub Actions CI pipeline, Test Plan (Tools, UI/CI Approach, Risks), and 1 Bug Report.
