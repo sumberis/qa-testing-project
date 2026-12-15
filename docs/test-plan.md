@@ -76,5 +76,5 @@ Tests follow the **Test Pyramid** (fast unit tests at the base, API integration 
 ---
 
 ## 7. Roles & Responsibilities
-- **Sümeyye Beriş (`@sumberis` — UI & CI Lead):** Repository initialization, Page Objects (`pages/`), 5 Playwright UI tests (`tests/ui/`), GitHub Actions CI pipeline (`.github/workflows/ci.yml`), 1 GitHub Issue (`error_user` checkout blocker), and Test Plan technical architecture, CI approach & risk sections.
-- **Berra Demiralay (Unit, API & Docs Lead):** `src/shop_utils.py`, 5 `pytest` unit tests (`tests/unit/`), 4 `requests` API tests (`tests/api/`), 2 GitHub Issues (`problem_user` defects), `README.md`, and Test Plan scope, test data & entry/exit alignment.
+- **Sümeyye Beriş (`@sumberis` - UI & CI Lead):** Repository initialization, Page Objects (`pages/`), 5 Playwright UI tests (`tests/ui/`), GitHub Actions CI pipeline (`.github/workflows/ci.yml`), 1 GitHub Issue (`error_user` checkout blocker), and Test Plan technical architecture, CI approach & risk sections.
+- **Berra Demiralay (`@berryhibiscuz` - Unit, API & Docs Lead):** `src/shop_utils.py`, 5 `pytest` unit tests (`tests/unit/`), 4 `requests` API tests (`tests/api/`), 2 GitHub Issues (`problem_user` defects), `README.md`, and Test Plan scope, test data & entry/exit alignment.
