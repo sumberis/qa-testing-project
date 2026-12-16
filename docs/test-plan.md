@@ -54,13 +54,13 @@ Tests follow the **Test Pyramid** (fast unit tests at the base, API integration 
 
 ## 5. Entry & Exit Criteria
 - **Entry Criteria (Definition of Ready):**
-1. All minimum automated tests (5 unit functions / 8 runs, 4 API, 5 UI — 17 total pytest executions) implemented, merged to `main`, and 100% passing in GitHub Actions CI.
+  1. Repository initialized with `requirements.txt`, `pytest.ini`, and collaborator access granted to the instructor.
   2. Virtual environment and Playwright Chromium installed; public SUT URLs (`saucedemo.com`, `jsonplaceholder.typicode.com`) verified reachable over HTTPS.
   3. Test data partitions and folder ownership agreed between both team members.
 - **Exit Criteria (Definition of Done):**
-  1. All minimum automated tests (5 unit, 4 API, 5 UI) implemented, merged to `main`, and 100% passing in GitHub Actions CI.
+  1. All minimum automated tests (5 unit functions / 8 runs, 4 API, 5 UI — 17 total pytest executions) implemented, merged to `main`, and 100% passing in GitHub Actions CI.
   2. Three distinct, reproducible Sauce Demo defects reported in GitHub Issues with screenshots and severity/priority labels.
-  3. `README.md` verified by clean local execution, `docs/test-plan.md` finalized within 2 pages, and both members ready to explain all code lines before the Week 14 freeze.
+  3. `README.md` verified by clean local execution, `docs/test-plan.md` finalized within 2 pages, and both members ready to explain all code lines before the deadline.
 
 ---
 

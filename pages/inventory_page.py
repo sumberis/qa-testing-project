@@ -6,6 +6,7 @@ class InventoryPage:
 
     def __init__(self, page: Page):
         self.page = page
+        self.title = page.locator("[data-test='title']")
         self.add_backpack_btn = page.locator("[data-test='add-to-cart-sauce-labs-backpack']")
         self.remove_backpack_btn = page.locator("[data-test='remove-sauce-labs-backpack']")
         self.cart_badge = page.locator("[data-test='shopping-cart-badge']")

@@ -34,6 +34,8 @@ def test_apply_discount_various_rates(amount, discount, expected):
 
 def test_apply_discount_invalid_percentage_raises_error():
     with pytest.raises(ValueError, match="Discount percentage"):
+        apply_discount(100.0, -10)
+    with pytest.raises(ValueError, match="Discount percentage"):
         apply_discount(100.0, 150)
 
 

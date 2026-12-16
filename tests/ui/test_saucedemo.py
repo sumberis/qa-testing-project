@@ -7,11 +7,12 @@ from pages.checkout_page import CheckoutPage
 
 def test_valid_user_login(page: Page):
     login_page = LoginPage(page)
+    inventory_page = InventoryPage(page)
     login_page.open()
     login_page.login("standard_user", "secret_sauce")
 
     expect(page).to_have_url(InventoryPage.URL)
-    expect(page.locator("[data-test='title']")).to_have_text("Products")
+    expect(inventory_page.title).to_have_text("Products")
 
 
 def test_locked_out_user_login_negative(page: Page):

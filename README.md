@@ -17,18 +17,16 @@ Automated test suite developed for the **Software Testing and Automation** final
 ```
 ## Prerequisites
 
-- Python 3.9+
+- Python 3.12+
 - pip (Python package manager)
 
 ## Installation
 
 1. Clone the repository:
-
 ```
 git clone https://github.com/sumberis/qa-testing-project.git
 cd qa-testing-project
 ```
-
 2. Install the required Python dependencies:
 ```
     pip install -r requirements.txt
