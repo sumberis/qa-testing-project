@@ -3,7 +3,7 @@
 Automated test suite developed for the **Software Testing and Automation** final project at Istanbul Medipol University. The project covers unit, API, and UI test automation integrated with GitHub Actions CI.
 
 ## Project Structure
-
+```
 ├── .github/workflows/   # GitHub Actions CI pipeline
 ├── docs/                # Test plan documentation (max 2 pages)
 ├── pages/               # Page Object Model (POM) classes for Sauce Demo
@@ -14,7 +14,7 @@ Automated test suite developed for the **Software Testing and Automation** final
 │   └── unit/            # Pytest unit tests for shop_utils
 ├── pytest.ini           # Pytest configuration
 └── requirements.txt     # Project dependencies
-
+```
 ## Prerequisites
 
 - Python 3.9+
