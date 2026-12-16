@@ -26,7 +26,7 @@ Tests follow the **Test Pyramid** (fast unit tests at the base, API integration 
 
 | Test Level | Target & Count | Test Types | ISTQB Design Techniques Applied | Tooling |
 | :--- | :--- | :--- | :--- | :--- |
-| **Component (Unit)** | `src/shop_utils.py` (5+ tests, 1 fixture, 1 parametrized) | Functional, Boundary, Negative, Regression | **EP**, **BVA** (valid `0%–100%` vs. invalid `-10`, `150%` raising `ValueError`), Decision/Shipping rules | Python, `pytest` |
+| **Component (Unit)** | `src/shop_utils.py` (5 functions / 8 runs; 1 fixture, 1 parametrized) | Functional, Boundary, Negative, Regression | **EP**, **2-value BVA** (discounts `0%–100%`, invalid `-10` & `150%` raising `ValueError`; shipping `$49.99` vs. `$50.00`) | Python, `pytest` |
 | **System Integration (API)** | JSONPlaceholder `/posts` (4 tests, incl. 1 negative) | Functional, Contract/Status, Negative, Regression | **EP** (valid ID `1` vs. non-existent ID `99999`), Schema & HTTP status validation (`200`, `201`, `404`) | Python, `requests`, `pytest` |
 | **System (UI)** | Sauce Demo (5 tests, incl. checkout & 2 negative) | Functional, Smoke, End-to-End, Negative, Regression | **EP** (valid vs. locked-out user), **State Transition** (`Logged out -> Products -> Cart -> Checkout -> Complete` + invalid direct-URL jump) | `Playwright`, `pytest-playwright`, Page Object Model |
 | **Exploratory (Manual)** | Sauce Demo personas (3 GitHub Issues) | Functional, Usability, Experience-based | **Exploratory Charter** (time-boxed sessions on `error_user` and `problem_user`), **Error Guessing** | Chrome, GitHub Issues |
@@ -47,14 +47,14 @@ Tests follow the **Test Pyramid** (fast unit tests at the base, API integration 
 | Layer | Test Data & Partitions | Purpose |
 | :--- | :--- | :--- |
 | **UI (Sauce Demo)** | `standard_user` (valid), `locked_out_user` (invalid/locked), `error_user` & `problem_user` (exploratory defects); password `secret_sauce`; checkout info (`Sumeyye`, `Beris`, `34000`) | Positive E2E flow, negative login partition, unauthenticated redirect, and defect reproduction |
-| **Unit (`shop_utils`)** | `sample_cart` fixture (`Sauce Labs Backpack` at `$29.99`, `Sauce Labs Bike Light` at `$9.99`); parametrized discounts (`0%`, `20%`, `50%`, `100%`); invalid inputs (`-10`, `150%`) | Valid/invalid partitions, boundary validation, and `ValueError` exception handling |
+| **Unit (`shop_utils`)** | `sample_cart` fixture (`Backpack` `$29.99 x 1`, `Bike Light` `$9.99 x 2` = `$49.97`) and empty cart (`[]`); parametrized discounts (`0%`, `20%`, `50%`, `100%`); invalid inputs (`-10`, `150%`); shipping thresholds (`$49.99` vs. `$50.00`) | Valid/invalid partitions, 2-value BVA thresholds, and `ValueError` exception handling |
 | **API (JSONPlaceholder)** | Existing post ID `1`, query `userId=1`, `POST` JSON payload (`title`, `body`, `userId`), non-existent post ID `99999` | Read, filter, create, and negative `404` error verification |
 
 ---
 
 ## 5. Entry & Exit Criteria
 - **Entry Criteria (Definition of Ready):**
-  1. Repository initialized with `requirements.txt`, `pytest.ini`, and collaborator access granted to the instructor.
+1. All minimum automated tests (5 unit functions / 8 runs, 4 API, 5 UI — 17 total pytest executions) implemented, merged to `main`, and 100% passing in GitHub Actions CI.
   2. Virtual environment and Playwright Chromium installed; public SUT URLs (`saucedemo.com`, `jsonplaceholder.typicode.com`) verified reachable over HTTPS.
   3. Test data partitions and folder ownership agreed between both team members.
 - **Exit Criteria (Definition of Done):**
