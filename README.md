@@ -4,16 +4,16 @@ Automated test suite developed for the **Software Testing and Automation** final
 
 ## Project Structure
 
-    ├── .github/workflows/   # GitHub Actions CI pipeline
-    ├── docs/                # Test plan documentation (max 2 pages)
-    ├── pages/               # Page Object Model (POM) classes for Sauce Demo
-    ├── src/                 # Source helper module for unit testing (shop_utils.py)
-    ├── tests/
-    │   ├── api/             # REST API tests for JSONPlaceholder
-    │   ├── ui/              # Playwright end-to-end UI tests for Sauce Demo
-    │   └── unit/            # Pytest unit tests for shop_utils
-    ├── pytest.ini           # Pytest configuration
-    └── requirements.txt     # Project dependencies
+├── .github/workflows/   # GitHub Actions CI pipeline
+├── docs/                # Test plan documentation (max 2 pages)
+├── pages/               # Page Object Model (POM) classes for Sauce Demo
+├── src/                 # Source helper module for unit testing (shop_utils.py)
+├── tests/
+│   ├── api/             # REST API tests for JSONPlaceholder
+│   ├── ui/              # Playwright end-to-end UI tests for Sauce Demo
+│   └── unit/            # Pytest unit tests for shop_utils
+├── pytest.ini           # Pytest configuration
+└── requirements.txt     # Project dependencies
 
 ## Prerequisites
 
@@ -24,17 +24,19 @@ Automated test suite developed for the **Software Testing and Automation** final
 
 1. Clone the repository:
 
-    git clone [https://github.com/sumberis/qa-testing-project.git](https://github.com/sumberis/qa-testing-project.git)
-    cd qa-testing-project
+```
+git clone https://github.com/sumberis/qa-testing-project.git
+cd qa-testing-project
+```
 
 2. Install the required Python dependencies:
-
+```
     pip install -r requirements.txt
-
+```
 3. Install Playwright browser binaries (required for UI tests):
-
+```
     playwright install chromium
-
+```
 ## Running the Tests
 
 - **Run all tests (Unit, API, and UI):** `pytest`
